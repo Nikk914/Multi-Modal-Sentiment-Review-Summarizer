@@ -1,0 +1,17 @@
+pandas
+numpy
+spacy>=3.0.0
+en-core-web-sm==3.8.0
+scikit-learn
+xgboost
+transformers
+accelerate>=1.1.0
+torch
+flask
+plotly
+datasets
+rouge-score
+beautifulsoup4
+sentencepiece
+tqdm
+kagglehub

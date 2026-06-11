@@ -1,0 +1,21 @@
+# VS Code
+.vscode/
+
+# Dataset
+archive/
+data/reviews.csv
+*.sqlite
+
+# Generated files
+data/cleaned_reviews.csv
+results.json
+
+# Models
+models/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
